@@ -5,6 +5,13 @@ Use it when you have multiple stages (development, integration, staging and live
 
 # Usage
 
+## basic concepts
+
+### Environments
+An environment is a target system e.g. a test system or a live system on which the conig ex/importer is running.
+There might be things different across the environments e.g. on a test system you might have test accounts for payment provider settings.
+
+
 ## export
 oxid config:export --env="integration"
 
